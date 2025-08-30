@@ -1,0 +1,12 @@
+File Path,Extension,Detected Type,Status,Suspicious
+/home/loki/Projects/Project1_File_Type_Identification_Tool/Demo_Files/ABIS Company profile.pdf:Zone.Identifier,identifier,"ASCII text, with CRLF line terminators",Mismatch,
+/home/loki/Projects/Project1_File_Type_Identification_Tool/Demo_Files/ABIS pdf.pdf,pdf,"PDF document, version 1.5, 13 page(s)",OK,
+/home/loki/Projects/Project1_File_Type_Identification_Tool/Demo_Files/Cursor_zip.zip,zip,"Zip archive data, at least v1.0 to extract, compression method=store",OK,
+/home/loki/Projects/Project1_File_Type_Identification_Tool/Demo_Files/Purple Electric Animated.zip:Zone.Identifier,identifier,"ASCII text, with CRLF line terminators",Mismatch,
+/home/loki/Projects/Project1_File_Type_Identification_Tool/Demo_Files/Rainmeter-4.5.23_exe.exe,exe,"PE32 executable (GUI) Intel 80386, for MS Windows, Nullsoft Installer self-extracting archive, 5 sections",OK,executable disguised as image
+/home/loki/Projects/Project1_File_Type_Identification_Tool/Demo_Files/cyber_demo.xlsx,xlsx,Microsoft Excel 2007+,Mismatch,
+/home/loki/Projects/Project1_File_Type_Identification_Tool/Demo_Files/image copy.png,png,"PNG image data, 916 x 634, 8-bit/color RGB, non-interlaced",OK,
+/home/loki/Projects/Project1_File_Type_Identification_Tool/Demo_Files/image.png,png,"PNG image data, 1199 x 610, 8-bit/color RGBA, non-interlaced",OK,
+/home/loki/Projects/Project1_File_Type_Identification_Tool/README.md,md,"Python script, Unicode text, UTF-8 text executable",Mismatch,executable disguised as image
+/home/loki/Projects/Project1_File_Type_Identification_Tool/Scanner.py,py,"Python script, ASCII text executable",OK,executable disguised as image
+/home/loki/Projects/Project1_File_Type_Identification_Tool/scan_log.txt,txt,"ASCII text, with very long lines (345)",OK,
